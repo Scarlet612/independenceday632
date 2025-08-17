@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>
+        78th Independence Day of India
+    </title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>Independence Day of India 🇮</header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="history.html">History</a>
+        <a href="freedomfighters.html">freedom Fighters</a>
+        <a href="facts.html">Facts</a>
+    </nav>
+    <div class="anthem-container">
+        <h2>🎶 National Anthem Of India- Jana Gana Mana</h2>
+         <audio id="anthem" src="media/national-anthem.mp3"></audio>
+          <button id="anthemToggleBtn">🎶 Play National Anthem</button>
+
+    </div>
+    <section>
+        <h1> Welcome to Our Independence Day Tribute
+        </h1>
+        <p>
+           Independence Day is celebrated annually on 15 August as a public holiday in India commemorating the nation's independence from the United Kingdom on 15 August 1947.
+           On this day the Indian Independence Act 1947 came into effect, transferring legislative sovereignty to the Indian Constituent Assembly.  
+           On each subsequent Independence Day, the incumbent Prime Minister customarily raises the flag and gives an address to the nation.The entire event is broadcast by Doordarshan, India's national broadcaster, and usually begins with the shehnai music of Ustad Bismillah Khan. Independence Day is observed throughout India with flag-hoisting ceremonies, parades and cultural events.
+           It is a national holiday in the country.
+        </p>
+        <figure>
+        <img src="images/independence.jpg" alt="Indian National Congress Formation ">
+        <figcaption style="text-align:center;font-style: italic;">India's Independence Day.. August 15 </figcaption>
+        </figure>
+    </section>
+    <footer>
+        Made with love in India 
+    </footer>
+    <script>
+  const anthem = document.getElementById("anthem");
+  const toggleBtn = document.getElementById("anthemToggleBtn");
+
+  toggleBtn.addEventListener("click", () => {
+    if (anthem.paused) {
+      anthem.play();
+      toggleBtn.textContent = "⏸ Pause Anthem";
+    } else {
+      anthem.pause();
+      anthem.currentTime = 0;
+      toggleBtn.textContent = "▶ Play Anthem";
+    }
+  });
+</script>
+
+</body>
+</html>
